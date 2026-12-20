@@ -87,3 +87,7 @@ python kimi-api/validate_tools.py kimi-k3.1-pro kimi-code/k3.1-pro
 服务端地区与额度限制继续生效。不要将端口直接开放公网；本项目没有为多用户公网服务设计。仓库和发行包不包含账号数据、本地 API Key、日志、Mira 安装包或运行备份。
 
 本仓库未声明第三方程序或捕获提示的再许可授权。Mira、Kimi Code 及其工具材料的相关权利仍属于原权利人。
+
+## 许可范围
+
+本仓库中由 nannnannan 享有版权的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。Mira、Kimi Code、捕获的系统提示、工具定义及其在文档中的副本均不在本许可范围内，相关权利归原权利人。

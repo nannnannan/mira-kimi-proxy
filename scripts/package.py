@@ -2,7 +2,7 @@
 from pathlib import Path
 import hashlib,json,re,zipfile
 ROOT=Path(__file__).resolve().parents[1]
-FILES=['.gitignore','README.md','package.json',
+FILES=['.gitignore','README.md','LICENSE','package.json',
  'kimi-api/native-runtime.cjs','kimi-api/proxy.cjs','kimi-api/start.ps1','kimi-api/stop.ps1',
  'kimi-api/runtime-selection.json','kimi-api/verify_k31.py','kimi-api/validate_tools.py',
  'kimi-protocol/tools.json','kimi-protocol/system-prompt.template.txt','kimi-protocol/adapter.py',
